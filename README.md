@@ -1,6 +1,6 @@
 ![L.I.A](https://raw.githubusercontent.com/AlexLiberty/StarCitizen_VoicePack_Releases/main/assets/IMG_7076.png)
 
-[🇺🇦 Українська](README.md) · [🇬🇧 English](README.en.md) · [🇩🇪 Deutsch](README.de.md)
+[🇺🇦 Українська](README.md) · [🇬🇧 English](README.en.md) · [🇩🇪 Deutsch](README.de.md) · [🇪🇸 Español](README.es.md)
 
 # Л.І.А — голосовий асистент для Star Citizen
 
